@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Carrinho</title>
+    <meta charset="UTF-8">
+    <style>
+body{
+    background-color: #4A90E2;
+}
+#promo{
+    color: red;
+}
+table {
+  background-color: white;
+  width: 60%;              
+  border-collapse: collapse;
+  margin: auto;             
+}
+th, td {
+  border: 4px solid black; 
+  padding: 10px;           
+  text-align: center;      
+}
+th {
+  background-color: gray; 
+}
+button{
+    border-bottom: 4px;
+}
+footer{
+  text-align: center;
+  color: black;
+  position:static;   
+  bottom: 0;         
+  width: 100%;  
+} 
+</style>
+</head>
+<body>
+   <h1>AQUI ESTÁ SEU CARRINHO</h1>
+   <p><b>Confira seu <u>carrinho</u> abaixo antes de realizar seu pagamento.<br></b></p>
+<p id="promo">PARABÉNS VOCÊ ESCOLHEU NOSSA PLACA DE VÍDEO RTX 3050 E PARTICIPOU DA PROMOÇÃO E GANHOU FRETE GRÁTIS PARA TODO O BRASIL!!!</p>
+   
+<table>
+    <tr>
+        <th>Produto</th>
+        <th>Valor</th>
+        <th>Quantidade</th>
+    </tr>
+<tr>
+        <td>Processador AMD Ryzen 5 5500, 3.6GHz</td>
+        <td>R$550</td>
+        <td>1</td>
+    </tr>
+
+    <tr>
+        <td>Placa-Mãe ASUS TUF GAMING A520M-PLUS</td>
+        <td>R$550</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4</td>
+        <td>R$200</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Placa de Vídeo MSI NVIDIA Geforce - RTX 3050</td>
+        <td>R$1.350</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>SSD Rise Mode Gamer M.2 Z Series Pro 2TB</td>
+        <td>R$200</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Fonte Atx Potência 500w</td>
+        <td>R$180</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>TOTAL</td>
+        <td>R$3.000</td>
+        <td>6</td>
+    </tr>
+</table>
+<p>Após revisar seu carrinho e conferir todos os itens escolhidos,<b>você está quase lá!</b><br>
+Agora é so <u>finalizar</u> adicionando os dados da sua compra para garantir seus produtos com seguyrança e praticidade.<br>
+<b>PREENCHA OS DADOS PEDIDOS ABAIXO E FINALE SEU PEDIDO.</b></p>
+
+<form>
+     <label for="cidade">Digite sua cidade:</label>
+     <input type="text" id="cidade" name="cidade" required><br>
+
+     <label for="estado">Estado:</label>
+     <select> id="estado" name="estado">
+           <option value="">Selecione seu estado</option>
+           <option value="mg">Minas Gerais</option>
+           <option value="rj">Rio de Janeiro</option>
+           <option value="sp">São Paulo</option>
+           <option value="es">Espirito Santo</option> 
+    </select><br>
+
+    <label for="pg">Forma de pagamento:</label>
+        <select id="pg" name="pg">
+      <option value="">Selecione</option>
+      <option value="boleto">Boleto</option>
+      <option value="cartao">Cartão de Crédito</option>
+      <option value="pix">Pix</option>
+    </select>
+</form>
+
+<a href="conosco.html" target="_self">
+    <button><b>FINALIZAR PEDIDO</b></button>
+</a>
+<footer>
+   <p>&copy 2025 MICHETTI'S GAMING <br>
+   Heitor Michetti | Email: heitormichett22022006@gmail.com <br>
+   Contato: (31)98257-3062 </p>
+
+</footer>
+
+
+
+
+
+</body>
+</html>
